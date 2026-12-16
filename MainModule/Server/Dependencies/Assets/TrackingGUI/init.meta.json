@@ -1,0 +1,60 @@
+{
+  "className": "BillboardGui",
+  "properties": {
+    "Active": false,
+    "AlwaysOnTop": true,
+    "Brightness": 1,
+    "ClipsDescendants": false,
+    "Enabled": true,
+    "ExtentsOffset": {
+      "Vector3": [
+        0,
+        0,
+        0
+      ]
+    },
+    "ExtentsOffsetWorldSpace": {
+      "Vector3": [
+        0,
+        3.25,
+        0
+      ]
+    },
+    "LightInfluence": 0,
+    "Size": {
+      "UDim2": [
+        [
+          0,
+          100
+        ],
+        [
+          0,
+          20
+        ]
+      ]
+    },
+    "SizeOffset": {
+      "Vector2": [
+        0,
+        0
+      ]
+    },
+    "StudsOffset": {
+      "Vector3": [
+        0,
+        0,
+        0
+      ]
+    },
+    "StudsOffsetWorldSpace": {
+      "Vector3": [
+        0,
+        0,
+        0
+      ]
+    },
+    "ZIndexBehavior": {
+      "Enum": 0
+    }
+  }
+}

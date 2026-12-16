@@ -1,4 +1,7 @@
 return {
+	"[v3.1.3 - 2026-12-16]";
+    "Fixed some commands";
+	"";
 	"[v3.1.2 - 2026-10-20]";
     "Roblox new chat rule things";
     "";

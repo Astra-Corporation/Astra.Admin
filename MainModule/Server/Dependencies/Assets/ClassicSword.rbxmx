@@ -407,10 +407,13 @@ local function lunge()
 	anim.Parent = Tool
 	
 	
-	--[[force = Instance.new("BodyVelocity")
-	force.velocity = Vector3.new(0,10,0) 
- 	force.maxForce = Vector3.new(0,4000,0)
- 	force.Parent = Tool.Parent.Torso]]
+	if Tool:GetAttribute("Float") == true then
+		force = Instance.new("BodyVelocity")
+		force.velocity = Vector3.new(0,10,0) 
+		force.maxForce = Vector3.new(0,4000,0)
+		force.Parent = Tool.Parent.Torso
+	end
+
 	task.wait(.25)
 	swordOut()
 	task.wait(.25)

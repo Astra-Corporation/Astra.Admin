@@ -3304,7 +3304,7 @@ return function(Vargs, env)
 			Description = "Gives the target player(s) a sword";
 			AdminLevel = "Moderators";
 			Function = function(Player, Args)
-				local Sword = Deps.Assets.SecureSword or Deps.Assets.ClassicSword
+				local Sword = Deps.Assets.ClassicSword
 				if Args[2] then
 					Sword:SetAttribute("TeamKill", string.lower(Args[2]) == "true")
 				else

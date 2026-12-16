@@ -23,10 +23,6 @@ return function(Vargs)
 		}
 	end
 	
-	pcall(function()
-		Variables.Version = VersionInstance.Value
-	end)
-
 	Logs.AddLog(Logs.Script, "Loading Astra...")
 
 	local function loadAstraModule(plugin)
@@ -75,5 +71,9 @@ return function(Vargs)
 		)
 	end
 	Settings.CustomKickMessages.AntiKickMessage = Variables.AntiKickMessage
+	pcall(function()
+		Variables.Version = VersionInstance.Value
+	end)
+
 	Logs.AddLog(Logs.Script, "Done loading Astra Core Modules")
 end

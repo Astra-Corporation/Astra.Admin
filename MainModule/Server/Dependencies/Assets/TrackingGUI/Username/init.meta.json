@@ -1,0 +1,106 @@
+{
+  "className": "TextLabel",
+  "properties": {
+    "Active": false,
+    "AnchorPoint": {
+      "Vector2": [
+        0.5,
+        0
+      ]
+    },
+    "AutomaticSize": {
+      "Enum": 0
+    },
+    "BackgroundColor3": {
+      "Color3": [
+        1,
+        1,
+        1
+      ]
+    },
+    "BackgroundTransparency": 1,
+    "BorderColor3": {
+      "Color3": [
+        0.10588236153125763,
+        0.16470588743686676,
+        0.20784315466880798
+      ]
+    },
+    "BorderMode": {
+      "Enum": 0
+    },
+    "BorderSizePixel": 0,
+    "ClipsDescendants": false,
+    "LayoutOrder": 0,
+    "LineHeight": 1,
+    "MaxVisibleGraphemes": -1,
+    "Position": {
+      "UDim2": [
+        [
+          0.5,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "RichText": false,
+    "Rotation": 0,
+    "Selectable": false,
+    "Size": {
+      "UDim2": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "SizeConstraint": {
+      "Enum": 0
+    },
+    "Text": "Username",
+    "TextColor3": {
+      "Color3": [
+        1,
+        1,
+        1
+      ]
+    },
+    "TextScaled": true,
+    "TextSize": 14,
+    "TextStrokeColor3": {
+      "Color3": [
+        0,
+        0,
+        0
+      ]
+    },
+    "TextStrokeTransparency": 0.8999999761581421,
+    "TextTransparency": 0,
+    "TextTruncate": {
+      "Enum": 0
+    },
+    "TextWrapped": true,
+    "TextXAlignment": {
+      "Enum": 2
+    },
+    "TextYAlignment": {
+      "Enum": 1
+    },
+    "Visible": true,
+    "ZIndex": 1,
+    "FontFace": {
+      "Font": {
+        "family": "rbxasset://fonts/families/SourceSansPro.json",
+        "style": "Normal",
+        "weight": "Bold"
+      }
+    }
+  }
+}
